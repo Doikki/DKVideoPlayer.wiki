@@ -58,12 +58,25 @@ IjkPlayer虽然内部实现和MediaPlayer大相径庭，但暴露出来的API和
 |:---:|:---:|
 |STATE_ERROR|播放出错|
 |STATE_IDLE|静止状态，此时播放器还未进行初始化|
-|STATE_PREPARING|正在准备播放，调用了prepareAsync()或prepare()即进入此状态|
+|STATE_PREPARING|正在准备播放，调用了prepareAsync()即进入此状态|
 |STATE_PREPARED|准备完成状态，播放器此时会回调了onPrepared()方法|
 |STATE_PLAYING|正在播放状态，调用了start()方法即进入此状态|
 |STATE_PAUSED|暂停播放状态，调用了pause()方法即进入此状态|
 |STATE_PLAYBACK_COMPLETED|播放完成状态，播放器此时会回调onCompletion()方法|
 |STATE_BUFFERING|缓冲状态，seekTo方法会触发此状态，播放器此时会回调onInfo()方法|
 |STATE_BUFFERED|缓冲结束状态，播放器此时会回调onInfo()方法|
-
+### 播放器状态
+|名称|简介|
+|:---:|:---:|
+|PLAYER_NORMAL|小屏状态|
+|PLAYER_FULL_SCREEN|全屏状态|
+### 视频画面比例
+|名称|简介|
+|:---:|:---:|
+|SCREEN_SCALE_DEFAULT|默认的比例，按照视频宽高等比缩放并填充视频框，视频比例和视频框比例不同时有黑边|
+|SCREEN_SCALE_16_9|16:9，画面可能变形|
+|SCREEN_SCALE_4_3|4:3，画面可能变形|
+|SCREEN_SCALE_MATCH_PARENT|填充视频框，画面可能变形|
+|SCREEN_SCALE_ORIGINAL|以视频原始宽高显示，可能出现裁切画面，显示不全|
+|SCREEN_SCALE_CENTER_CROP|和ImageView的CenterCrop类似，可能出现裁切画面，显示不全|
 
