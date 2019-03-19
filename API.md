@@ -80,3 +80,17 @@ IjkPlayer虽然内部实现和MediaPlayer大相径庭，但暴露出来的API和
 |SCREEN_SCALE_ORIGINAL|以视频原始宽高显示，可能出现裁切画面，显示不全|
 |SCREEN_SCALE_CENTER_CROP|和ImageView的CenterCrop类似，可能出现裁切画面，显示不全|
 
+# BaseVideoController
+|方法名|简介|
+|:---:|:---:|
+|protected abstract int getLayoutId()|抽象方法，设置控制器布局文件，子类必须实现|
+|public void show()|控制器显示|
+|public void hide()|控制器隐藏|
+|public void setPlayerState(int playerState)|用于在IjkVideoView中向控制器传递播放器状态|
+|public void setPlayState(int playState)|用于在IjkVideoView中向控制器传递播放状态|
+|public void showStatusView()|显示错误界面和网络提示界面|
+|public void hideStatusView()|隐藏错误界面和网络提示界面|
+|protected void doPauseResume()|播放和暂停的逻辑|
+|protected void doStartStopFullScreen()|横竖屏切换的逻辑|
+|protected int setProgress()|实现刷新进度条的逻辑|
+
