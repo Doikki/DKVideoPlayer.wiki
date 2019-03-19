@@ -1,5 +1,5 @@
 # 简单使用
-1.添加类库
+## 1.添加类库
 ```
 gradle
 
@@ -27,7 +27,7 @@ dependencies {
 ```
 或者将library下载并导入项目中使用
 
-2.添加布局
+## 2.添加布局
 ```xml
 <com.dueeeke.videoplayer.player.IjkVideoView
         android:id="@+id/player"
@@ -35,7 +35,7 @@ dependencies {
         android:layout_height="300dp" />
 ```
 
-3.设置视频地址、标题、Controller等
+## 3.设置视频地址、标题、Controller等
 ```java
 ijkVideoView.setUrl(URL_VOD); //设置视频地址
 ijkVideoView.setTitle("网易公开课-如何掌控你的自由时间"); //设置视频标题
@@ -55,7 +55,7 @@ PlayerConfig playerConfig = new PlayerConfig.Builder()
 ijkVideoView.setPlayerConfig(playerConfig);
 ```
 
-4.在`Activity`中
+## 4.在`Activity`中
 ```java
 @Override
     protected void onPause() {
@@ -84,7 +84,7 @@ ijkVideoView.setPlayerConfig(playerConfig);
     }
 ```
 
-5.在`AndroidManifest.xml`中
+## 5.在`AndroidManifest.xml`中
 ```
 <activity
     android:name=".PlayerActivity"
