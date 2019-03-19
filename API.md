@@ -27,9 +27,9 @@ IjkPlayer虽然内部实现和MediaPlayer大相径庭，但暴露出来的API和
 |public int getCurrentPlayState()|获取当前的播放状态|
 |public long getTcpSpeed()|获取缓冲的网速|
 |public void setSpeed(float speed)|设置播放速度|
-|public void refresh()|刷新播放器，重新开始播放|
+|public void replay(boolean resetPosition)|重新播放，resetPosition 是否从头开始播放|
 |public void skipPositionWhenPlay(int position)|一开始播放就seek到预先设置好的位置|
-|public void setVolume(float v1, float v2)|设置音量 0.0f-1.0f 之间 v1 左声道音量 v2 右声道音量|
+|public void setVolume(float v1, float v2)|设置音量， 0.0f-1.0f 之间 ，v1 左声道音量， v2 右声道音量|
 |public void setProgressManager(@Nullable ProgressManager progressManager)|设置进度管理器，用于保存播放进度|
 |public void setLooping(boolean looping)|循环播放， 默认不循环播放|
 |public void setAutoRotate(boolean autoRotate)|是否自动旋转， 默认不自动旋转|
@@ -44,7 +44,6 @@ IjkPlayer虽然内部实现和MediaPlayer大相径庭，但暴露出来的API和
 |public void startFullScreen()|进入全屏|
 |public void stopFullScreen()|退出全屏|
 |public boolean isFullScreen()|是否处于全屏|
-|public void retry()|重试播放，比如播放出错时|
 |public boolean onBackPressed()|用于改变返回键的逻辑|
 |public void setScreenScale(int screenScale)|设置视频显示比例|
 |public void setMirrorRotation(boolean enable)|设置是否开镜像旋转|
