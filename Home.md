@@ -3,13 +3,6 @@
 ```
 gradle
 
-allprojects {
-    repositories {
-        ...
-        maven { url 'https://jitpack.io' }
-    }
-}
-
 dependencies {
     # 必选，可兼容市面上绝大部分设备
     implementation 'com.github.dueeeke.dkplayer:dkplayer-java:2.5.6'
