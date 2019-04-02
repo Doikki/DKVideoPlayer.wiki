@@ -50,6 +50,11 @@ IjkPlayer虽然内部实现和MediaPlayer大相径庭，但暴露出来的API和
 |public Bitmap doScreenShot()|视频截图|
 |public int[] getVideoSize()|获取视频宽高,其中width: mVideoSize[0], height: mVideoSize[1]|
 |public void setRotation(float rotation)|旋转画面 rotation 需要旋转的角度|
+|public void setPlayOnMobileNetwork(boolean playOnMobileNetwork)|设置调用start()后在移动环境下是否继续播放，默认不继续播放|
+|public void startTinyScreen()|开启小屏播放|
+|public void stopTinyScreen()|退出小屏播放|
+|public boolean isTinyScreen()|是否处于小屏播放状态|
+|public void setTinyScreenSize(int[] tinyScreenSize)|设置小屏的宽高|
 
 ## Contants
 ### 播放状态
