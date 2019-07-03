@@ -80,3 +80,27 @@ videoView.start(); //开始播放，不调用则不自动播放
     android:configChanges="orientation|screenSize|keyboardHidden"
     android:screenOrientation="portrait" /> <!-- or android:screenOrientation="landscape"-->
 ```
+# 切换播放核心
+首先需要引入相关依赖
+#### 全局切换
+```
+ VideoViewManager.setConfig(VideoViewConfig.newBuilder()
+         .setLogEnabled(BuildConfig.DEBUG)
+         //使用使用IjkPlayer解码
+         .setPlayerFactory(IjkPlayerFactory.create(this))
+         //使用ExoPlayer解码
+         .setPlayerFactory(ExoMediaPlayerFactory.create(this))
+         //使用MediaPlayer解码
+         .setPlayerFactory(AndroidMediaPlayerFactory.create(this))
+         .build());
+```
+#### 临时切换
+调用VideoView中的setPlayerFactory方法，需要在start方法之前调用方可生效
+```
+//使用IjkPlayer解码
+mVideoView.setPlayerFactory(IjkPlayerFactory.create(this));
+//使用ExoPlayer解码
+mVideoView.setPlayerFactory(ExoMediaPlayerFactory.create(this));
+//使用MediaPlayer解码
+mVideoView.setPlayerFactory(AndroidMediaPlayerFactory.create(this));
+```
