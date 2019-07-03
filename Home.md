@@ -83,6 +83,7 @@ videoView.start(); //开始播放，不调用则不自动播放
 ## 切换播放核心
 首先需要引入相关依赖，需要注意，播放器内部**默认使用系统MediaPlayer进行解码**
 #### 全局切换
+建议在`Application`中调用
 ```
  VideoViewManager.setConfig(VideoViewConfig.newBuilder()
          .setLogEnabled(BuildConfig.DEBUG)
@@ -95,7 +96,7 @@ videoView.start(); //开始播放，不调用则不自动播放
          .build());
 ```
 #### 临时切换
-调用VideoView中的setPlayerFactory方法，需要在start方法之前调用方可生效
+调用`VideoView`中的`setPlayerFactory`方法，需要在`start`方法之前调用方可生效
 ```
 //使用IjkPlayer解码
 mVideoView.setPlayerFactory(IjkPlayerFactory.create(this));
