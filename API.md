@@ -1,10 +1,5 @@
-介绍API之前先来介绍一下MediaPlayer的状态转换图，此图来自Google的开发文档
-![](https://developer.android.com/images/mediaplayer_state_diagram.gif)
-
-IjkPlayer虽然内部实现和MediaPlayer大相径庭，但暴露出来的API和MediaPlayer几乎是一模一样，状态转换的关系也大体相同，上图可以清晰看出各个状态的转换关系，这是理解整个播放器架构的关键所在.
-
-# IjkVideoView
-## Public methods
+## VideoView
+#### Public methods
 |方法名|简介|
 |:---:|:---:|
 |public void setUrl(String url)|设置播放地址|
@@ -56,8 +51,8 @@ IjkPlayer虽然内部实现和MediaPlayer大相径庭，但暴露出来的API和
 |public boolean isTinyScreen()|是否处于小屏播放状态|
 |public void setTinyScreenSize(int[] tinyScreenSize)|设置小屏的宽高|
 
-## Contants
-### 播放状态
+#### Contants
+##### 播放状态
 |名称|简介|
 |:---:|:---:|
 |STATE_ERROR|播放出错|
@@ -69,12 +64,12 @@ IjkPlayer虽然内部实现和MediaPlayer大相径庭，但暴露出来的API和
 |STATE_PLAYBACK_COMPLETED|播放完成状态，播放器此时会回调onCompletion()方法|
 |STATE_BUFFERING|缓冲状态，seekTo方法会触发此状态，播放器此时会回调onInfo()方法|
 |STATE_BUFFERED|缓冲结束状态，播放器此时会回调onInfo()方法|
-### 播放器状态
+##### 播放器状态
 |名称|简介|
 |:---:|:---:|
 |PLAYER_NORMAL|小屏状态|
 |PLAYER_FULL_SCREEN|全屏状态|
-### 视频画面比例
+##### 视频画面比例
 |名称|简介|
 |:---:|:---:|
 |SCREEN_SCALE_DEFAULT|默认的比例，按照视频宽高等比缩放并填充视频框，视频比例和视频框比例不同时有黑边|
@@ -84,7 +79,7 @@ IjkPlayer虽然内部实现和MediaPlayer大相径庭，但暴露出来的API和
 |SCREEN_SCALE_ORIGINAL|以视频原始宽高显示，可能出现裁切画面，显示不全|
 |SCREEN_SCALE_CENTER_CROP|和ImageView的CenterCrop类似，可能出现裁切画面，显示不全|
 
-# BaseVideoController
+## BaseVideoController
 |方法名|简介|
 |:---:|:---:|
 |protected abstract int getLayoutId()|抽象方法，设置控制器布局文件，子类必须实现|
