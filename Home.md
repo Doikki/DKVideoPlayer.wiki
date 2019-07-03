@@ -86,7 +86,6 @@ videoView.start(); //开始播放，不调用则不自动播放
 建议在`Application`中调用
 ```
  VideoViewManager.setConfig(VideoViewConfig.newBuilder()
-         .setLogEnabled(BuildConfig.DEBUG)
          //使用使用IjkPlayer解码
          .setPlayerFactory(IjkPlayerFactory.create(this))
          //使用ExoPlayer解码
