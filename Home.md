@@ -106,3 +106,12 @@ mVideoView.setPlayerFactory(AndroidMediaPlayerFactory.create(this));
 ```
 ## 高级用法
 参考demo ╰（￣▽￣）╭
+## 混淆
+```
+-keep class com.dueeeke.videoplayer.** { *; }
+-dontwarn com.dueeeke.videoplayer.**
+
+# ijkplayer
+-keep class tv.danmaku.ijk.** { *; }
+-dontwarn tv.danmaku.ijk.**
+```
