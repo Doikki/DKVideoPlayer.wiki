@@ -7,25 +7,29 @@
 gradle
 
 dependencies {
-    # 必选，可兼容市面上绝大部分设备
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:2.5.7'
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-armv7a:2.5.7'
+    # 必选，内部默认使用系统mediaplayer进行解码
+    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:3.0.0'
 
-    # 可选，用于兼容一些其他的CPU架构
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-armv5:2.5.7'
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-arm64:2.5.7'
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-x86:2.5.7'
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-x86_64:2.5.7'
+    # 可选，包含StandardVideoController的实现
+    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:3.0.0'
 
-    # 可选，里面包含StandardVideoController的实现
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:2.5.7'
+    # 可选，使用exoplayer进行解码
+    implementation 'com.github.dueeeke.dkplayer:player-exo:3.0.0'
+
+    # 可选，使用ijkplayer进行解码
+    implementation 'com.github.dueeeke.dkplayer:player-ijk:3.0.0'
+    implementation 'com.github.dueeeke.dkplayer:ijk-armv7a:3.0.0'
+    implementation 'com.github.dueeeke.dkplayer:ijk-armv5:3.0.0'
+    implementation 'com.github.dueeeke.dkplayer:ijk-arm64:3.0.0'
+    implementation 'com.github.dueeeke.dkplayer:ijk-x86:3.0.0'
+    implementation 'com.github.dueeeke.dkplayer:ijk-x86_64:3.0.0'
 }
 ```
 或者将library下载并导入项目中使用
 
 ## 2.添加布局
 ```xml
-<com.dueeeke.videoplayer.player.IjkVideoView
+<com.dueeeke.videoplayer.player.VideoView
         android:id="@+id/player"
         android:layout_width="match_parent"
         android:layout_height="300dp" />
@@ -33,11 +37,11 @@ dependencies {
 
 ## 3.设置视频地址、标题、Controller等
 ```java
-ijkVideoView.setUrl(URL_VOD); //设置视频地址
+videoView.setUrl(URL_VOD); //设置视频地址
 StandardVideoController controller = new StandardVideoController(this);
 controller.setTitle("网易公开课-如何掌控你的自由时间"); //设置视频标题
-ijkVideoView.setVideoController(controller); //设置控制器，如需定制可继承BaseVideoController
-ijkVideoView.start(); //开始播放，不调用则不自动播放
+videoView.setVideoController(controller); //设置控制器，如需定制可继承BaseVideoController
+videoView.start(); //开始播放，不调用则不自动播放
 ```
 
 ## 4.在`Activity`中
@@ -45,25 +49,25 @@ ijkVideoView.start(); //开始播放，不调用则不自动播放
 @Override
     protected void onPause() {
         super.onPause();
-        ijkVideoView.pause();
+        videoView.pause();
     }
 
     @Override
     protected void onResume() {
         super.onResume();
-        ijkVideoView.resume();
+        videoView.resume();
     }
 
     @Override
     protected void onDestroy() {
         super.onDestroy();
-        ijkVideoView.release();
+        videoView.release();
     }
     
 
     @Override
     public void onBackPressed() {
-        if (!ijkVideoView.onBackPressed()) {
+        if (!videoView.onBackPressed()) {
             super.onBackPressed();
         }
     }
