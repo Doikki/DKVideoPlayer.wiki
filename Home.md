@@ -1,8 +1,8 @@
-# 简单使用
+## 简单使用
 
 建议使用之前先把demo跑一下，我对很多使用姿势都进行了演示
 
-## 1.添加类库
+#### 1.添加类库
 ```
 gradle
 
@@ -27,7 +27,7 @@ dependencies {
 ```
 或者将library下载并导入项目中使用
 
-## 2.添加布局
+#### 2.添加布局
 ```xml
 <com.dueeeke.videoplayer.player.VideoView
         android:id="@+id/player"
@@ -35,7 +35,7 @@ dependencies {
         android:layout_height="300dp" />
 ```
 
-## 3.设置视频地址、标题、Controller等
+#### 3.设置视频地址、标题、Controller等
 ```java
 videoView.setUrl(URL_VOD); //设置视频地址
 StandardVideoController controller = new StandardVideoController(this);
@@ -44,7 +44,7 @@ videoView.setVideoController(controller); //设置控制器，如需定制可继
 videoView.start(); //开始播放，不调用则不自动播放
 ```
 
-## 4.在`Activity`中
+#### 4.在`Activity`中
 ```java
 @Override
     protected void onPause() {
@@ -73,15 +73,15 @@ videoView.start(); //开始播放，不调用则不自动播放
     }
 ```
 
-## 5.在`AndroidManifest.xml`中
+#### 5.在`AndroidManifest.xml`中
 ```
 <activity
     android:name=".PlayerActivity"
     android:configChanges="orientation|screenSize|keyboardHidden"
     android:screenOrientation="portrait" /> <!-- or android:screenOrientation="landscape"-->
 ```
-# 切换播放核心
-首先需要引入相关依赖
+## 切换播放核心
+首先需要引入相关依赖，需要注意，播放器内部**默认使用系统MediaPlayer进行解码**
 #### 全局切换
 ```
  VideoViewManager.setConfig(VideoViewConfig.newBuilder()
@@ -104,3 +104,5 @@ mVideoView.setPlayerFactory(ExoMediaPlayerFactory.create(this));
 //使用MediaPlayer解码
 mVideoView.setPlayerFactory(AndroidMediaPlayerFactory.create(this));
 ```
+## 高级用法
+参考demo ╰（￣▽￣）╭
