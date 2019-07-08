@@ -8,21 +8,21 @@ gradle
 
 dependencies {
     # 必选，内部默认使用系统mediaplayer进行解码
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:3.0.1'
+    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:3.0.2'
 
     # 可选，包含StandardVideoController的实现
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:3.0.1'
+    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:3.0.2'
 
     # 可选，使用exoplayer进行解码
-    implementation 'com.github.dueeeke.dkplayer:player-exo:3.0.1'
+    implementation 'com.github.dueeeke.dkplayer:player-exo:3.0.2'
 
     # 可选，使用ijkplayer进行解码
-    implementation 'com.github.dueeeke.dkplayer:player-ijk:3.0.1'
-    implementation 'com.github.dueeeke.dkplayer:ijk-armv7a:3.0.1'
-    implementation 'com.github.dueeeke.dkplayer:ijk-armv5:3.0.1'
-    implementation 'com.github.dueeeke.dkplayer:ijk-arm64:3.0.1'
-    implementation 'com.github.dueeeke.dkplayer:ijk-x86:3.0.1'
-    implementation 'com.github.dueeeke.dkplayer:ijk-x86_64:3.0.1'
+    implementation 'com.github.dueeeke.dkplayer:player-ijk:3.0.2'
+    implementation 'com.github.dueeeke.dkplayer:ijk-armv7a:3.0.2'
+    implementation 'com.github.dueeeke.dkplayer:ijk-armv5:3.0.2'
+    implementation 'com.github.dueeeke.dkplayer:ijk-arm64:3.0.2'
+    implementation 'com.github.dueeeke.dkplayer:ijk-x86:3.0.2'
+    implementation 'com.github.dueeeke.dkplayer:ijk-x86_64:3.0.2'
 }
 ```
 或者将library下载并导入项目中使用
@@ -111,7 +111,11 @@ mVideoView.setPlayerFactory(AndroidMediaPlayerFactory.create(this));
 -keep class com.dueeeke.videoplayer.** { *; }
 -dontwarn com.dueeeke.videoplayer.**
 
-# ijkplayer
+# IjkPlayer
 -keep class tv.danmaku.ijk.** { *; }
 -dontwarn tv.danmaku.ijk.**
+
+#ExoPlayer
+-keep class com.google.android.exoplayer2.** { *; }
+-dontwarn com.google.android.exoplayer2.**
 ```
