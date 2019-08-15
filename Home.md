@@ -13,7 +13,7 @@ dependencies {
     # 可选，包含StandardVideoController的实现
     implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:3.0.2'
 
-    # 可选，使用exoplayer进行解码
+    # 可选，使用exoplayer进行解码（推荐）
     implementation 'com.github.dueeeke.dkplayer:player-exo:3.0.2'
 
     # 可选，使用ijkplayer进行解码
