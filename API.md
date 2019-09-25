@@ -31,8 +31,6 @@
 |public void setUsingSurfaceView(boolean usingSurfaceView)|是否启用SurfaceView，默认不启用|
 |public void setEnableAudioFocus(boolean enableAudioFocus)|是否开启AudioFocus监听， 默认开启|
 |public void setEnableMediaCodec(boolean enableMediaCodec)|是否使用MediaCodec进行解码（硬解码），默认不开启，使用软解|
-|public void addToVideoViewManager()|添加到VideoViewManager|
-|public void setCustomMediaPlayer(@NonNull AbstractPlayer abstractPlayer)|自定义播放核心|
 |public void addOnVideoViewStateChangeListener(@NonNull OnVideoViewStateChangeListener listener)|监听播放状态变化|
 |public void removeOnVideoViewStateChangeListener(@NonNull OnVideoViewStateChangeListener listener)|移除状态监听|
 |public void clearOnVideoViewStateChangeListeners()|移除所有状态监听|
@@ -45,7 +43,6 @@
 |public Bitmap doScreenShot()|视频截图|
 |public int[] getVideoSize()|获取视频宽高,其中width: mVideoSize[0], height: mVideoSize[1]|
 |public void setRotation(float rotation)|旋转画面 rotation 需要旋转的角度|
-|public void setPlayOnMobileNetwork(boolean playOnMobileNetwork)|设置调用start()后在移动环境下是否继续播放，默认不继续播放|
 |public void startTinyScreen()|开启小屏播放|
 |public void stopTinyScreen()|退出小屏播放|
 |public boolean isTinyScreen()|是否处于小屏播放状态|
