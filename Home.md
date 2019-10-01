@@ -26,9 +26,9 @@ dependencies {
 }
 ```
 或者将library下载并导入项目中使用
-注意：
-3.0.4及以后的版本同时支持了androidx和support library。
-3.1.2及以后的版本适配了刘海屏。
+#### 注意：
+* 3.0.4及以后的版本同时支持了androidx和support library。
+* 3.1.2及以后的版本适配了刘海屏。
 
 #### 2.添加布局
 ```xml
