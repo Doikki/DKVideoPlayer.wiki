@@ -1,6 +1,6 @@
 ## 简单使用
 
-建议使用之前先把demo跑一下，我对很多使用姿势都进行了演示
+建议使用之前先把demo跑一下，我对很多使用姿势都进行了演示。
 
 #### 1.添加类库
 ```
@@ -8,24 +8,27 @@ gradle
 
 dependencies {
     # 必选，内部默认使用系统mediaplayer进行解码
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:3.1.0'
+    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:3.1.2'
 
     # 可选，包含StandardVideoController的实现
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:3.1.0'
+    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:3.1.2'
 
     # 可选，使用exoplayer进行解码（推荐）
-    implementation 'com.github.dueeeke.dkplayer:player-exo:3.1.0'
+    implementation 'com.github.dueeeke.dkplayer:player-exo:3.1.2'
 
     # 可选，使用ijkplayer进行解码
-    implementation 'com.github.dueeeke.dkplayer:player-ijk:3.1.0'
-    implementation 'com.github.dueeeke.dkplayer:ijk-armv7a:3.1.0'
-    implementation 'com.github.dueeeke.dkplayer:ijk-armv5:3.1.0'
-    implementation 'com.github.dueeeke.dkplayer:ijk-arm64:3.1.0'
-    implementation 'com.github.dueeeke.dkplayer:ijk-x86:3.1.0'
-    implementation 'com.github.dueeeke.dkplayer:ijk-x86_64:3.1.0'
+    implementation 'com.github.dueeeke.dkplayer:player-ijk:3.1.2'
+    implementation 'com.github.dueeeke.dkplayer:ijk-armv7a:3.1.2'
+    implementation 'com.github.dueeeke.dkplayer:ijk-armv5:3.1.2'
+    implementation 'com.github.dueeeke.dkplayer:ijk-arm64:3.1.2'
+    implementation 'com.github.dueeeke.dkplayer:ijk-x86:3.1.2'
+    implementation 'com.github.dueeeke.dkplayer:ijk-x86_64:3.1.2'
 }
 ```
 或者将library下载并导入项目中使用
+注意：
+3.0.4及以后的版本同时支持了androidx和support library。
+3.1.2及以后的版本适配了刘海屏。
 
 #### 2.添加布局
 ```xml
