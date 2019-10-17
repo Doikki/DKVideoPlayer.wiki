@@ -8,27 +8,36 @@ gradle
 
 dependencies {
     # 必选，内部默认使用系统mediaplayer进行解码
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:3.1.2'
+    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:3.1.3'
 
     # 可选，包含StandardVideoController的实现
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:3.1.2'
+    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:3.1.3'
 
     # 可选，使用exoplayer进行解码（推荐）
-    implementation 'com.github.dueeeke.dkplayer:player-exo:3.1.2'
+    implementation 'com.github.dueeeke.dkplayer:player-exo:3.1.3'
 
     # 可选，使用ijkplayer进行解码
-    implementation 'com.github.dueeeke.dkplayer:player-ijk:3.1.2'
-    implementation 'com.github.dueeeke.dkplayer:ijk-armv7a:3.1.2'
-    implementation 'com.github.dueeeke.dkplayer:ijk-armv5:3.1.2'
-    implementation 'com.github.dueeeke.dkplayer:ijk-arm64:3.1.2'
-    implementation 'com.github.dueeeke.dkplayer:ijk-x86:3.1.2'
-    implementation 'com.github.dueeeke.dkplayer:ijk-x86_64:3.1.2'
+    implementation 'com.github.dueeeke.dkplayer:player-ijk:3.1.3'
 }
 ```
 或者将library下载并导入项目中使用
 #### 注意：
 * 3.0.4及以后的版本同时支持了androidx和support library。
 * 3.1.2及以后的版本适配了刘海屏。
+* 3.1.3及之后的版本已经将ijkplayer的so库合并到了player-ijk这个库里面了，开发者可通过abiFilters来筛选你需要的so，例如：
+```
+ndk {
+    abiFilters "armeabi-v7a"
+}
+```
+3.1.2及之前的版本需要单独引入ijkplayer的so库：
+```
+    implementation 'com.github.dueeeke.dkplayer:ijk-armv7a:3.x.x'
+    implementation 'com.github.dueeeke.dkplayer:ijk-armv5:3.x.x'
+    implementation 'com.github.dueeeke.dkplayer:ijk-arm64:3.x.x'
+    implementation 'com.github.dueeeke.dkplayer:ijk-x86:3.x.x'
+    implementation 'com.github.dueeeke.dkplayer:ijk-x86_64:3.x.x'
+```
 
 #### 2.添加布局
 ```xml
