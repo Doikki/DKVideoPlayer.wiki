@@ -13,7 +13,7 @@ dependencies {
     # 可选，包含StandardVideoController的实现
     implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:3.2.0'
 
-    # 可选，使用exoplayer进行解码（推荐）
+    # 可选，使用exoplayer进行解码
     implementation 'com.github.dueeeke.dkplayer:player-exo:3.2.0'
 
     # 可选，使用ijkplayer进行解码
@@ -50,12 +50,11 @@ ndk {
         android:layout_height="300dp" />
 ```
 
-#### 3.设置视频地址、标题、Controller等
+#### 3.设置视频地址、控制器等
 ```java
 videoView.setUrl(URL_VOD); //设置视频地址
-StandardVideoController controller = new StandardVideoController(this);
-controller.setTitle("网易公开课-如何掌控你的自由时间"); //设置视频标题
-videoView.setVideoController(controller); //设置控制器，如需定制可继承BaseVideoController
+StandardVideoController controller = new StandardVideoController(this); 
+videoView.setVideoController(controller); //设置控制器
 videoView.start(); //开始播放，不调用则不自动播放
 ```
 
