@@ -1,3 +1,4 @@
+很久没更新了，建议直接看我源码中的注释
 ## VideoView
 #### Public methods
 |方法名|简介|
