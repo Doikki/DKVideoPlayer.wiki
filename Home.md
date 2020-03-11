@@ -54,6 +54,7 @@ ndk {
 ```java
 videoView.setUrl(URL_VOD); //设置视频地址
 StandardVideoController controller = new StandardVideoController(this); 
+controller.addDefaultControlComponent("标题", false);
 videoView.setVideoController(controller); //设置控制器
 videoView.start(); //开始播放，不调用则不自动播放
 ```
