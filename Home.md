@@ -1,3 +1,22 @@
+## 特性
+| 功能  | MediaPlayer  | [IjkPlayer](https://github.com/bilibili/ijkplayer)  | [ExoPlayer](https://github.com/google/ExoPlayer)  |
+| :------------ | :------------ | :------------ | :------------ |
+|  调整显示比例 | 支持  | 支持  |  支持 |
+|  滑动调节播放进度、声音、亮度 | 支持  |  支持 | 支持  |
+|  双击播放、暂停 | 支持  |  支持 | 支持  |
+|  重力感应自动进入/退出全屏以及手动进入/退出全屏 | 支持  |  支持 | 支持  |
+|  倍速播放 | 不支持  |  支持 | 支持  |
+|  视频截图（使用SurfaceView时都不支持，默认用的是TextureView） | 支持  |  支持 | 支持  |
+|  列表小窗全局悬浮播放 | 支持  |  支持 | 支持  |
+|  连续播放一个列表的视频 | 支持  |  支持 | 支持  |
+|  广告播放 | 支持  |  支持 | 支持  |
+|  边播边缓存，使用了[ AndroidVideoCache ](https://github.com/danikula/AndroidVideoCache)实现 | 支持  |  支持 | 支持  |
+|  弹幕，使用[ DanmakuFlameMaster ](https://github.com/Bilibili/DanmakuFlameMaster)实现 | 支持  |  支持 | 支持  |
+|  多路播放器同时播放 | 支持  |  支持 | 支持  |
+|  没有任何控制UI的纯播放 | 支持  |  支持 | 支持  |
+|  Android 8.0画中画 | 支持  |  支持 | 支持  |
+|  无缝衔接播放 | 支持  |  支持 | 支持  |
+|  抖音，实现预加载 | 支持  |  支持 | 支持  |
 ## 简单使用
 
 建议使用之前先把demo跑一下，我对很多使用姿势都进行了演示。
