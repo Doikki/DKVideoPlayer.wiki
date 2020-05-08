@@ -68,6 +68,7 @@ ndk {
         android:layout_width="match_parent"
         android:layout_height="300dp" />
 ```
+注意：一定要定死宽高
 
 #### 3.设置视频地址、控制器等
 ```java
