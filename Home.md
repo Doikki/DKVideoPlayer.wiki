@@ -25,21 +25,25 @@
 ```
 gradle
 
+repositories {
+    mavenCentral()
+}
+
 dependencies {
     # 必选，内部默认使用系统mediaplayer进行解码
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:3.2.6'
+    implementation 'xyz.doikki.android.dkplayer:dkplayer-java:3.3.0'
 
     # 可选，包含StandardVideoController的实现
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:3.2.6'
+    implementation 'xyz.doikki.android.dkplayer:dkplayer-ui:3.3.0'
 
     # 可选，使用exoplayer进行解码
-    implementation 'com.github.dueeeke.dkplayer:player-exo:3.2.6'
+    implementation 'xyz.doikki.android.dkplayer:player-exo:3.3.0'
 
     # 可选，使用ijkplayer进行解码
-    implementation 'com.github.dueeeke.dkplayer:player-ijk:3.2.6'
+    implementation 'xyz.doikki.android.dkplayer:player-ijk:3.3.0'
     
     # 可选，如需要缓存或者抖音预加载功能请引入此库
-    implementation 'com.github.dueeeke.dkplayer:videocache:3.2.6'
+    implementation 'xyz.doikki.android.dkplayer:videocache:3.3.0'
 }
 ```
 或者将library下载并导入项目中使用
@@ -59,6 +63,14 @@ ndk {
     implementation 'com.github.dueeeke.dkplayer:ijk-arm64:3.x.x'
     implementation 'com.github.dueeeke.dkplayer:ijk-x86:3.x.x'
     implementation 'com.github.dueeeke.dkplayer:ijk-x86_64:3.x.x'
+```
+* 3.2.6及之前的版本发布在jcenter,需通过如下方式引入：
+```
+    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:x.x.x'
+    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:x.x.x'
+    implementation 'com.github.dueeeke.dkplayer:player-exo:x.x.x'
+    implementation 'com.github.dueeeke.dkplayer:player-ijk:x.x.x'
+    implementation 'com.github.dueeeke.dkplayer:videocache:x.x.x'
 ```
 
 #### 2.添加布局
