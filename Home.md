@@ -31,19 +31,19 @@ repositories {
 
 dependencies {
     # 必选，内部默认使用系统mediaplayer进行解码
-    implementation 'xyz.doikki.android.dkplayer:dkplayer-java:3.3.0'
+    implementation 'xyz.doikki.android.dkplayer:dkplayer-java:3.3.1'
 
     # 可选，包含StandardVideoController的实现
-    implementation 'xyz.doikki.android.dkplayer:dkplayer-ui:3.3.0'
+    implementation 'xyz.doikki.android.dkplayer:dkplayer-ui:3.3.1'
 
     # 可选，使用exoplayer进行解码
-    implementation 'xyz.doikki.android.dkplayer:player-exo:3.3.0'
+    implementation 'xyz.doikki.android.dkplayer:player-exo:3.3.1'
 
     # 可选，使用ijkplayer进行解码
-    implementation 'xyz.doikki.android.dkplayer:player-ijk:3.3.0'
+    implementation 'xyz.doikki.android.dkplayer:player-ijk:3.3.1'
     
     # 可选，如需要缓存或者抖音预加载功能请引入此库
-    implementation 'xyz.doikki.android.dkplayer:videocache:3.3.0'
+    implementation 'xyz.doikki.android.dkplayer:videocache:3.3.1'
 }
 ```
 或者将library下载并导入项目中使用
@@ -75,7 +75,7 @@ ndk {
 
 #### 2.添加布局
 ```xml
-<com.dueeeke.videoplayer.player.VideoView
+<xyz.doikki.videoplayer.player.VideoView
         android:id="@+id/player"
         android:layout_width="match_parent"
         android:layout_height="300dp" />
@@ -155,8 +155,8 @@ mVideoView.setPlayerFactory(AndroidMediaPlayerFactory.create());
 参考demo ╰（￣▽￣）╭
 ## 混淆
 ```
--keep class com.dueeeke.videoplayer.** { *; }
--dontwarn com.dueeeke.videoplayer.**
+-keep class xyz.doikki.videoplayer.** { *; }
+-dontwarn xyz.doikki.videoplayer.**
 
 # IjkPlayer
 -keep class tv.danmaku.ijk.** { *; }
