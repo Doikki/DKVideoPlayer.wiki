@@ -53,24 +53,8 @@ dependencies {
 * 3.1.3及之后的版本已经将ijkplayer的so库合并到了player-ijk这个库里面了，开发者可通过abiFilters来筛选你需要的so，例如：
 ```
 ndk {
-    abiFilters "armeabi-v7a"
+    abiFilters "arm64-v8a"
 }
-```
-3.1.2及之前的版本需要单独引入ijkplayer的so库：
-```
-    implementation 'com.github.dueeeke.dkplayer:ijk-armv7a:3.x.x'
-    implementation 'com.github.dueeeke.dkplayer:ijk-armv5:3.x.x'
-    implementation 'com.github.dueeeke.dkplayer:ijk-arm64:3.x.x'
-    implementation 'com.github.dueeeke.dkplayer:ijk-x86:3.x.x'
-    implementation 'com.github.dueeeke.dkplayer:ijk-x86_64:3.x.x'
-```
-* 3.2.6及之前的版本发布在jcenter,需通过如下方式引入：
-```
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-java:x.x.x'
-    implementation 'com.github.dueeeke.dkplayer:dkplayer-ui:x.x.x'
-    implementation 'com.github.dueeeke.dkplayer:player-exo:x.x.x'
-    implementation 'com.github.dueeeke.dkplayer:player-ijk:x.x.x'
-    implementation 'com.github.dueeeke.dkplayer:videocache:x.x.x'
 ```
 
 #### 2.添加布局
