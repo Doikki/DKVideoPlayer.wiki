@@ -31,19 +31,19 @@ repositories {
 
 dependencies {
     # 必选，内部默认使用系统mediaplayer进行解码
-    implementation 'xyz.doikki.android.dkplayer:dkplayer-java:3.3.5'
+    implementation 'xyz.doikki.android.dkplayer:dkplayer-java:3.3.6'
 
     # 可选，包含StandardVideoController的实现
-    implementation 'xyz.doikki.android.dkplayer:dkplayer-ui:3.3.5'
+    implementation 'xyz.doikki.android.dkplayer:dkplayer-ui:3.3.6'
 
     # 可选，使用exoplayer进行解码
-    implementation 'xyz.doikki.android.dkplayer:player-exo:3.3.5'
+    implementation 'xyz.doikki.android.dkplayer:player-exo:3.3.6'
 
     # 可选，使用ijkplayer进行解码
-    implementation 'xyz.doikki.android.dkplayer:player-ijk:3.3.5'
+    implementation 'xyz.doikki.android.dkplayer:player-ijk:3.3.6'
     
     # 可选，如需要缓存或者抖音预加载功能请引入此库
-    implementation 'xyz.doikki.android.dkplayer:videocache:3.3.5'
+    implementation 'xyz.doikki.android.dkplayer:videocache:3.3.6'
 }
 ```
 或者将library下载并导入项目中使用
