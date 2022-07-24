@@ -31,31 +31,22 @@ repositories {
 
 dependencies {
     # 必选，内部默认使用系统mediaplayer进行解码
-    implementation 'xyz.doikki.android.dkplayer:dkplayer-java:3.3.6'
+    implementation 'xyz.doikki.android.dkplayer:dkplayer-java:3.3.7'
 
     # 可选，包含StandardVideoController的实现
-    implementation 'xyz.doikki.android.dkplayer:dkplayer-ui:3.3.6'
+    implementation 'xyz.doikki.android.dkplayer:dkplayer-ui:3.3.7'
 
     # 可选，使用exoplayer进行解码
-    implementation 'xyz.doikki.android.dkplayer:player-exo:3.3.6'
+    implementation 'xyz.doikki.android.dkplayer:player-exo:3.3.7'
 
     # 可选，使用ijkplayer进行解码
-    implementation 'xyz.doikki.android.dkplayer:player-ijk:3.3.6'
+    implementation 'xyz.doikki.android.dkplayer:player-ijk:3.3.7'
     
     # 可选，如需要缓存或者抖音预加载功能请引入此库
-    implementation 'xyz.doikki.android.dkplayer:videocache:3.3.6'
+    implementation 'xyz.doikki.android.dkplayer:videocache:3.3.7'
 }
 ```
 或者将library下载并导入项目中使用
-#### 注意：
-* 3.0.4及以后的版本同时支持了androidx和support library。
-* 3.1.2及以后的版本适配了刘海屏。
-* 3.1.3及之后的版本已经将ijkplayer的so库合并到了player-ijk这个库里面了，开发者可通过abiFilters来筛选你需要的so，例如：
-```
-ndk {
-    abiFilters "arm64-v8a"
-}
-```
 
 #### 2.添加布局
 ```xml
